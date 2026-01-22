@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0a0a0a"/>
+  <circle cx="512" cy="512" r="150" fill="#d4a537" opacity="0.3"/>
+  <text x="512" y="560" font-size="150" text-anchor="middle" fill="#d4a537">⚔️</text>
+</svg>
